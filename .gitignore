@@ -1,1 +1,7 @@
 node_modules
+
+# Keep local and deployment configuration out of Git.
+.env
+.env.*
+!.env.example
+!.env.*.example
